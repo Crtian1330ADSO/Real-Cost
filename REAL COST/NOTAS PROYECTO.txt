@@ -1,0 +1,56 @@
+function login() {
+    var email = document.getElementById("email").value;
+    var password =
+document.getElementById("password").value;
+    
+    if (email === "" || password === ""){
+        document.getElementById("error-message"). textContent="Por favor ingrese un correo electrónico y una contraseña validos.";
+
+    }
+    else if (email === "usuario@example.com" && password === "contraseña"){
+        //Autenticacion exitosa
+        document.getElementById ("error-message"). textContent ="";
+        // Aca redirigiremos al usuario a realizar otras acciones depues de iniciar sesión
+    }
+    else
+        //Autenticacion fallida
+        document.getElementById ("error-message")textContent = "Error la contraseña que has escrito para el usuario es incorrecta. Intente de nuevo.";
+         
+
+}   
+
+
+
+antiguo
+
+
+// Espera que el documento esté completamente cargado
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.getElementById("formulario-usuario");
+  const respuesta = document.getElementById("respuesta");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault(); // Evita que se envíe el formulario
+
+    const correo_electronico = document.getElementById("nombre").value.trim();
+    const contraseña = document.getElementById("email").value.trim();
+
+    // Validación simple
+    if (correo_electronico === "" || contraseña === "") {
+      respuesta.style.color = "red";
+      respuesta.textContent = "Por favor completa todos los campos.";
+    } else {
+      respuesta.style.color = "green";
+      respuesta.textContent = `Let's Go, ¡A rodar!`;
+
+      // Limpiar el formulario
+      form.reset();
+    }
+  });
+});
+
+function mostrarFormulario() {
+    const form = document.getElementById('formulario-usuario');
+    form.style.display = form.style.display = 'none' ? 'block' : 'none' ;
+}
+

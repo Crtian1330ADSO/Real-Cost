@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu-RealCost</title>
+    <link rel="stylesheet" href="Estilos.css">
+    <script src="scrip.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="menu-icon">☰</div>
+        <div class="logo">
+            <img src="logotipo REAL COST.png" alt="Este es el logotipo de RealCost">
+        </div>
+
+    </header>
+    <main class="main-content">
+        <h2 class="titulo"> Elige el modo en el que deseas iniciar sesion</h2>
+        <section class="seleccionar-modo">
+            <div class="usuario">
+                <a href="javascrip:void(0);" onclick="mostrarFormulario()">
+                    <img src="logo usuario.png" alt="Usuario">
+                </a>
+            </div>
+            
+                <p>USUARIO</p>
+
+
+            <div id="formulario-usuario" style="display: none;">
+                <form action="iniciarsesion" method="post">
+                    <label for="email">Correo electronico:</label><br>
+                    <input type="email" id="email" name="email" required> <br>
+
+                    <label for="contraseña">Contraseña:</label><br>
+                    <input type="password" id="contraseña" name="contraseña" required> <br><br>
+
+                    <button type="submit">Iniciar sesión</button>
+                </form>
+            </div>
+
+
+            <div class="conductor">
+                <img src="logo conductor.png" alt="Conductor">
+                <p>CONDUCTOR</p>                
+            </div>
+            <div> <a href="#"> Registrarme </a></div>
+            
+        </section>
+
+    </main>
+    <footer class="footer">
+        <p> 2025 Real Cost Technologies, Inc. | <a href="#">Privacidad</a> | <a href="#">Accesibilidad</a> | <a href="#">Terminos</a>  </p>
+    </footer>
+</body>
+</html>
